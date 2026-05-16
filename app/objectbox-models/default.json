@@ -1,0 +1,115 @@
+{
+  "_note1": "KEEP THIS FILE! Check it into a version control system (VCS) like git.",
+  "_note2": "ObjectBox manages crucial IDs for your object model. See docs for details.",
+  "_note3": "If you have VCS merge conflicts, you must resolve them according to ObjectBox docs.",
+  "entities": [
+    {
+      "id": "1:7810595862936090257",
+      "lastPropertyId": "6:2353058805243790633",
+      "name": "FrameEntity",
+      "properties": [
+        {
+          "id": "1:7658662214518319462",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:5735518356240977025",
+          "name": "imagePath",
+          "type": 9
+        },
+        {
+          "id": "3:3615929488731365197",
+          "name": "caption",
+          "type": 9
+        },
+        {
+          "id": "4:8489615838385828557",
+          "name": "processingStatus",
+          "type": 9
+        },
+        {
+          "id": "5:5321123753510865926",
+          "name": "skipReason",
+          "type": 9
+        },
+        {
+          "id": "6:2353058805243790633",
+          "name": "timestamp",
+          "type": 6
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "2:4917779473527765907",
+      "lastPropertyId": "5:7913713929962133814",
+      "name": "PersonEntity",
+      "properties": [
+        {
+          "id": "1:3823677375067563518",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:5853881421435305504",
+          "name": "name",
+          "type": 9
+        },
+        {
+          "id": "3:5925136044835267789",
+          "name": "embeddings",
+          "type": 28
+        },
+        {
+          "id": "4:6459779256422325320",
+          "name": "embeddingCount",
+          "type": 5
+        },
+        {
+          "id": "5:7913713929962133814",
+          "name": "createdAt",
+          "type": 6
+        }
+      ],
+      "relations": []
+    },
+    {
+      "id": "3:1265340007158260241",
+      "lastPropertyId": "3:2522531502109580283",
+      "name": "SummaryEntity",
+      "properties": [
+        {
+          "id": "1:1677338411175137026",
+          "name": "id",
+          "type": 6,
+          "flags": 1
+        },
+        {
+          "id": "2:7701409104387096068",
+          "name": "summary",
+          "type": 9
+        },
+        {
+          "id": "3:2522531502109580283",
+          "name": "createdAt",
+          "type": 6
+        }
+      ],
+      "relations": []
+    }
+  ],
+  "lastEntityId": "3:1265340007158260241",
+  "lastIndexId": "0:0",
+  "lastRelationId": "0:0",
+  "lastSequenceId": "0:0",
+  "modelVersion": 5,
+  "modelVersionParserMinimum": 5,
+  "retiredEntityUids": [],
+  "retiredIndexUids": [],
+  "retiredPropertyUids": [],
+  "retiredRelationUids": [],
+  "version": 1
+}
